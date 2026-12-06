@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there 👋, I'm Suhas Prabhu,
+Senior Software Engineer with experience in SAP Commerce and a growing focus on Java microservices.
+
+##🛠️ Tech Stack 
+Java, Springboot, Spring Security, Spring Data JPA, Kafka,RabbitMQ, SOLR, SAP Commmerce Cloud/ SAP Hybris ,SQL
+
 
 <!--
 **SuhasPrabhu26VP/SuhasPrabhu26VP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
