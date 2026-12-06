@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Suhas Prabhu
 
-Senior Software Engineer with experience in SAP Commerce and a growing focus on Java microservices.
+Senior Software Engineer with experience in SAP Commerce cloud and a growing focus on Java microservices.
 
 ## 🛠️ Tech Stack
 
